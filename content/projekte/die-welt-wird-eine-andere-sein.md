@@ -3,7 +3,7 @@ titel: DIE WELT WIRD EINE ANDERE SEIN (COPILOT)
 untertitel: KINOSPIELFILM
 kategorie: fiction
 datum: 2021-04-25
-vorschaubild: 04.jpg
+vorschaubild: die-welt-wird-eine-andere-sein-04.jpg
 ---
 
 Als Asli, eine kluge Studentin der Naturwissenschaften, Mitte der 90er Jahre den charismatischen Saeed trifft, ist es Liebe auf den ersten Blick. Die beiden heiraten und Asli schwört Saeed ewige Treue und verspricht, seine Geheimnisse niemals zu verraten. Die beiden scheinen eine rosige Zukunft vor sich zu haben. Doch dann trifft Saeed eine Entscheidung, die nicht nur Aslis Träume zerplatzen lässt, sondern die ganze Welt in ihren Grundfesten erschüttern.

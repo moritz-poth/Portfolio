@@ -3,7 +3,7 @@ titel: DER PALAST (STAFFEL 2)
 untertitel: ZDF SERIE
 kategorie: fiction
 datum: 2024-12-18
-vorschaubild: 19.jpg
+vorschaubild: der-palast-staffel-2-19.jpg
 ---
 
 Die zweite Staffel der Erfolgsserie rund um den legendären Revue-Palast erzählt vom Beginn einer neuen Ära. Im wiedervereinten Berlin betritt eine neue Generation ambitionierter junger Tanztalente die Bretter, die die Welt bedeuten: Luise, Lukas und Karla schaffen es unter der strengen Leitung der Ballettdirektorin Regina Feldmann ins Ensemble. Ihrem Traum so nah, ahnen die Neuen noch nichts von der drohenden Schließung des Hauses.

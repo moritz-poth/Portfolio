@@ -3,7 +3,7 @@ titel: UN ÉTAT D’URGENCE
 untertitel: KURZFILM
 kategorie: fiction
 datum: 2016-05-09
-vorschaubild: 10.jpg
+vorschaubild: un-etat-durgence-10.jpg
 ---
 
 Ein Film über die Angst einer Gesellschaft. Zwei Soldaten, die in Paris ein Gebäude bewachen. Ein herrenloser Koffer, neugierige Passanten, ein offenes Fenster und ein verrückter Obdachloser lassen die Situation eskalieren. Die Grenze zwischen Alltag und echter Gefahr verwischt.

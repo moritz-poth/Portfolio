@@ -3,7 +3,7 @@ titel: KRANK BERLIN (STAFFEL 2)
 untertitel: APPLE TV+ / ZDF SERIE
 kategorie: fiction
 datum: 2026-12-08
-vorschaubild: 01.jpg
+vorschaubild: krank-berlin-staffel-2-01.jpg
 ---
 
 In der zweiten Staffel hat Dr. Parker (Haley Louise Jones) endlich ihren Platz gefunden. Das Team der Notaufnahme ist für sie zu einer Art Familie geworden, nach der sie während ihrer gesamten beruflichen Laufbahn gesucht hat. Doch ihre Welt gerät aus den Fugen, als das wahr wird, was sich zum Ende der ersten Staffel abzeichnet: Die Private-Equity-Gesellschaft Cure Pulse übernimmt das Krankenhaus.

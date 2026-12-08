@@ -3,7 +3,7 @@ titel: DIE BLAUE SOPHIA
 untertitel: KURZFILM
 kategorie: fiction
 datum: 2015-09-03
-vorschaubild: 01.jpg
+vorschaubild: die-blaue-sophia-01.jpg
 ---
 
 Eine bitter-süße Komödie über einen Mann und dessen obsessiven Kampf um die seltene und wertvolle Briefmarke "Die Blaue Sophia". Es ist die letzte, die der Sammlung seiner kürzlich verstorbenen Ehefrau noch fehlt. Er erhofft sich durch den Erwerb dieser Briefmarke die tiefe Trauer der Verlusterfahrung überwinden zu können. Doch als er die Mitglieder seiner Blaskapelle um Hilfe bittet, nimmt die Geschichte eine unerwartete Wende. So greift er in seiner Verzweiflung zu immer verrückteren Mitteln, um das Geld für die Briefmarkenauktionen zu bekommen.

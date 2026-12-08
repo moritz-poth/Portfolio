@@ -3,7 +3,7 @@ titel: MY EX
 untertitel: ZDFneo Serie
 kategorie: fiction
 datum: 2026-05-17
-vorschaubild: 01.jpg
+vorschaubild: my-ex-01.jpg
 ---
 
 Ivy, eine ebenso romantische wie impulsive Interior-Designerin, steht nach dem Ende ihrer Beziehung vor einem emotionalen Neuanfang. Als sie sich auf dem Junggesellinnenabschied ihrer Freundin Emma plötzlich bei einer Tarot-Lesung eines hippen Großstadtorakels wiederfindet, erhält sie eine überraschende Prophezeiung: Ihre große Liebe ist jemand aus ihrer Vergangenheit und zu allem Übel hat sie nur bis zur Tag-und-Nacht-Gleiche im September – also drei Monate – Zeit, diese Person ausfindig zu machen.

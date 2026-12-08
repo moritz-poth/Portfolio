@@ -3,7 +3,7 @@ titel: 6MINUTEN66
 untertitel: DOKUMENTARFILM
 kategorie: documentary
 datum: 2018-12-17
-vorschaubild: 02.jpg
+vorschaubild: 6minuten66-02.jpg
 ---
 
 15 Regisseurinnen und Regisseure werden in einem Hotelzimmer mit einer ihnen unbekannten These zur Zukunft des Kinos alleingelassen. Sie haben 6 Minuten und 66 Sekunden Zeit. Es gibt zwei Kameras und sonst kein Gegenüber, keine Unterbrechungen und keine Rückfragen. Sie alle müssen sich verhalten, ihre Reaktionen sind das zentrale Element des Films.

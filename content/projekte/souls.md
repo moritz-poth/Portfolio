@@ -3,7 +3,7 @@ titel: SOULS
 untertitel: SKY ORIGINAL SERIE
 kategorie: fiction
 datum: 2022-04-19
-vorschaubild: 01.jpg
+vorschaubild: souls-01.jpg
 ---
 
 In Stockholm, the pregnant pathologist Allie tries everything possible to prevent her beloved husband and pilot Leo from taking a flight. In Berlin, 25-year-old Linn joins a cult whose members are desperate to believe in life after death for all kinds of reasons. And in a hospital in the middle of Germany, Hanna wakes up after a serious car accident and wonders how on earth her 14-year-old son Jacob managed to save them both from drowning in their car.

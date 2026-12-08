@@ -125,14 +125,18 @@ const projects = listMd(path.join(ROOT, 'content', 'projekte'))
     const dir = path.join(ROOT, 'content', 'projekte', slug);
     const files = fs.existsSync(dir) ? fs.readdirSync(dir).filter((x) => IMG_EXT.test(x)).sort() : [];
     if (!files.length) warnings.push(`Projekt "${slug}": keine Bilder im Ordner content/projekte/${slug}/`);
-    const images = files.map((name) => ({
-      file: path.join(dir, name),
-      name,
-      // Beschreibender Dateiname für die Google-Bildersuche, z. B. souls-01.jpg
-      out: `${slug}-${name.toLowerCase()}`,
-      src: url(`/${slug}/${encodeURIComponent(`${slug}-${name.toLowerCase()}`)}`),
-      ...imageSize(path.join(dir, name)),
-    }));
+    const images = files.map((name) => {
+      // Beschreibender Dateiname für die Google-Bildersuche, z. B. souls-01.jpg (Präfix nur, wenn er fehlt)
+      const lower = name.toLowerCase();
+      const out = lower.startsWith(`${slug}-`) ? lower : `${slug}-${lower}`;
+      return {
+        file: path.join(dir, name),
+        name,
+        out,
+        src: url(`/${slug}/${encodeURIComponent(out)}`),
+        ...imageSize(path.join(dir, name)),
+      };
+    });
     const thumb = images.find((i) => i.name === data.vorschaubild) || images[0];
     if (data.vorschaubild && thumb && thumb.name !== data.vorschaubild) {
       warnings.push(`Projekt "${slug}": Vorschaubild "${data.vorschaubild}" nicht gefunden, nehme ${thumb.name}`);

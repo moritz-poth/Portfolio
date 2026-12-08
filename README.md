@@ -19,7 +19,7 @@ Statische Version der Portfolio-Website. GitHub baut die Seite automatisch neu, 
 ## Neues Projekt anlegen
 
 1. In `content/projekte/` einen Ordner `mein-neuer-film` anlegen. Der Name wird zur Adresse: `moritz-poth.com/mein-neuer-film/` (nur Kleinbuchstaben, Zahlen und Bindestriche).
-2. Die Galerie-Bilder hineinlegen, benannt als `01.jpg`, `02.jpg` … (Reihenfolge = Dateiname, am besten 1600 px breit).
+2. Die Galerie-Bilder hineinlegen, benannt als `mein-neuer-film-01.jpg`, `mein-neuer-film-02.jpg` … (Ordnername + Nummer; gut für die Google-Bildersuche; Reihenfolge = Dateiname, am besten 1600 px breit). Heißt ein Bild nur `01.jpg`, setzt der Build den Ordnernamen beim Veröffentlichen selbst davor.
 3. Neben dem Ordner (also direkt in `content/projekte/`) eine Datei `mein-neuer-film.md` anlegen – gleicher Name wie der Ordner:
 
 ```
@@ -28,7 +28,7 @@ titel: MEIN NEUER FILM
 untertitel: Kinospielfilm
 kategorie: fiction
 datum: 2026-11-01
-vorschaubild: 01.jpg
+vorschaubild: mein-neuer-film-01.jpg
 ---
 
 Beschreibungstext. Eine Leerzeile beginnt einen neuen Absatz.

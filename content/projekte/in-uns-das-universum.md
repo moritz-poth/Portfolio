@@ -3,7 +3,7 @@ titel: IN UNS DAS UNIVERSUM
 untertitel: KURZFILM
 kategorie: fiction
 datum: 2013-10-20
-vorschaubild: 10.jpg
+vorschaubild: in-uns-das-universum-10.jpg
 ---
 
 "Je tiefer wir eindringen in uns selbst, je mehr wir uns versenken in unserer Physis und Psyche, um so abgründiger, bodenloser, unheimlicher und befremdlicher erscheinen wir uns selbst, und wir erkennen, was wir sind: Fremdkörper." <em>Timm Ullrichs</em>

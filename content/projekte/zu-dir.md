@@ -3,7 +3,7 @@ titel: ZU DIR?
 untertitel: KURZFILM
 kategorie: fiction
 datum: 2012-07-19
-vorschaubild: 04.jpg
+vorschaubild: zu-dir-04.jpg
 ---
 
 Können wir nach nur einer Nacht eine Person kennen? Was können uns Gegenstände über einen Menschen erzählen? Kann ein intimer Ort genug aussagen, um entscheiden zu können, ob man in eine Beziehung investieren möchte? Kennen sich zwei Menschen eher nach einem gemeinsamen One-night-stand oder nach dem sie die Wohnung des anderen alleine erkundet haben? Der Film dreht sich um diese Fragen und nimmt den Zuschauer mit auf eine Reise in die Intimsphäre eines Unbekannten.

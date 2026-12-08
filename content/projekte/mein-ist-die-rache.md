@@ -3,7 +3,7 @@ titel: MEIN IST DIE RACHE
 untertitel: KURZFILM
 kategorie: fiction
 datum: 2018-02-01
-vorschaubild: 08.jpg
+vorschaubild: mein-ist-die-rache-08.jpg
 ---
 
 Priester Benedikt trifft im Beichtstuhl auf einen unbekannten Mann, der ihn auf seine letze Predigt anspricht. Schnell wird klar, dass die zwei Männer mehr voneinander wissen, als ihnen lieb ist. Aus der Beichte wird ein Spiel um Leben und Tod.

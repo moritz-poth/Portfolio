@@ -3,7 +3,7 @@ titel: IL GIARDINO
 untertitel: KURZ-DOKUMENTARFILM
 kategorie: documentary
 datum: 2018-07-04
-vorschaubild: 01.jpg
+vorschaubild: il-giardino-01.jpg
 ---
 
 Ein schlichtes Containerdorf in der flirrenden Hitze des italienischen Sommers. Hier leben die Männer, die in orangenen Warnkleidungen eine neue Verkehrsader bauen. Die rhythmischen Wiederholungen ihres Alltags werden in Stille hingenommen. Ein nahegelegener Garten bietet Zuflucht in der menschengegeprägten Landschaft.
