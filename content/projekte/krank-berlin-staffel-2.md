@@ -18,7 +18,7 @@ Produktion: Violet Pictures GmbH, Real Film Berlin GmbH
 
 Darsteller*innen: Haley Louise Jones, Slavko Popadić, Şafak Şengül, Samirah Breuer, Bernhard Schütz, Teo Yoo, Peter Lohmeyer, Benjamin Radjaipour, Richard Sammel
 
-Drehbuch: N.N.
+Drehbuch: Samuel Jefferson, Paulina Lorenz, Lisa van Brakel
 Regie: Barbara Ott, Alex Schaad
 Kamera: Jieun Yi, Max Preiss, Falko Lachmund
 Schnitt: Julia Kovalenko, Gesa Jäger, Moritz Poth, David Wieching
