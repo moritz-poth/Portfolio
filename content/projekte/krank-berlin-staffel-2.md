@@ -23,7 +23,7 @@ Regie: Barbara Ott, Alex Schaad
 Kamera: Jieun Yi, Max Preiss, Falko Lachmund
 Schnitt: Julia Kovalenko, Gesa Jäger, Moritz Poth, David Wieching
 Musik: John Gürtler, Jan Miserre
-Produzentinnen: Alexis von Wittgenstein, Henning Kamm
+Produzent*innen: Alexis von Wittgenstein, Henning Kamm
 Redaktion: Franziska An der Gassen (Apple TV+), Beate Bramstedt (ZDF)
 
 © 2026
